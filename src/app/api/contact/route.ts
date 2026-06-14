@@ -16,7 +16,7 @@ export async function POST(req: Request) {
     // from .env
     const fromName = process.env.FROM_NAME || "Portfolio";
     const fromEmail = process.env.FROM_EMAIL || "fromportfolio@resend.dev";
-    const toEmail = process.env.TO_EMAIL || "turbofullstack.dev10@gmail.com ";
+    const toEmail = process.env.TO_EMAIL || "";
 
 
     const escapeHtml = (s: string) =>
@@ -101,7 +101,7 @@ export async function POST(req: Request) {
 
     //resend mail integration
     const res = await resend.emails.send({
-      from: fromName,// from : user user@gmail.com
+      from: fromEmail,// from : user user@gmail.com
       to: toEmail,                        // my personal email address
       subject: `New message from ${name}`, // title of the mail
       html: contactEmailHtml({ name, email, message, fromName }),
