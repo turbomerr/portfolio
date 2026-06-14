@@ -153,6 +153,41 @@ const socials = [
 
 const projects = [
   {
+    title: "Aircraft Sellsite",
+    description:
+      "An aircraft marketplace backend application built with TypeScript, Node.js and Express. It includes secure user authentication, MongoDB-based data management and Stripe payment integration for aircraft-related transactions.",
+    tags: [
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Stripe",
+    ],
+    links: [
+      {
+        href: "https://github.com/turbomerr/aircraft-sellsite",
+        label: "Code",
+      },
+    ],
+  },
+  {
+    title: "Versewalll",
+    description:
+      "A modern web platform that allows users to discover, create and share visually engaging verse-based content through a responsive and user-friendly interface.",
+    tags: ["TypeScript", "Web App", "Responsive Design"],
+    links: [
+      {
+        href: "https://versewalll.com/",
+        label: "Demo",
+      },
+      {
+        href: "https://github.com/turbomerr/versewalll",
+        label: "Code",
+      },
+    ],
+  },
+  {
     title: "Admin Dashboard",
     description:
       "The Admin Dashboard is a modern, responsive, and feature-rich web application designed for efficient management and visualization of data. Built with React, Tailwind CSS, and Recharts, this project provides a seamless user experience with an intuitive and sleek design.",
@@ -220,41 +255,6 @@ const projects = [
     links: [
       {
         href: "https://github.com/turbomerr/job-posting-website",
-        label: "Code",
-      },
-    ],
-  },
-  {
-    title: "Aircraft Sellsite",
-    description:
-      "An aircraft marketplace backend application built with TypeScript, Node.js and Express. It includes secure user authentication, MongoDB-based data management and Stripe payment integration for aircraft-related transactions.",
-    tags: [
-      "TypeScript",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "JWT",
-      "Stripe",
-    ],
-    links: [
-      {
-        href: "https://github.com/turbomerr/aircraft-sellsite",
-        label: "Code",
-      },
-    ],
-  },
-  {
-    title: "Versewalll",
-    description:
-      "A modern web platform that allows users to discover, create and share visually engaging verse-based content through a responsive and user-friendly interface.",
-    tags: ["TypeScript", "Web App", "Responsive Design"],
-    links: [
-      {
-        href: "https://versewalll.com/",
-        label: "Demo",
-      },
-      {
-        href: "https://github.com/turbomerr/versewalll",
         label: "Code",
       },
     ],
