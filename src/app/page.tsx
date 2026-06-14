@@ -250,18 +250,6 @@ const projects = [
   {
     title: "Job Bew",
     description:
-      "Job Posting Website — A modern web application built with Next.js and TypeScript for managing and displaying job listings. The project uses Prisma for database management, Tailwind CSS and shadcn/ui for a consistent, reusable, and responsive UI design.",
-    tags: ["Next.js", "Prisma", "Tailwind", "PostgreSQL"],
-    links: [
-      {
-        href: "https://github.com/turbomerr/job-posting-website",
-        label: "Code",
-      },
-    ],
-  },
-  {
-    title: "Job Bew",
-    description:
       "Job Posting Website — A modern web application built with Next.js (TypeScript) for managing and displaying job listings. The project uses Prisma for database management, Tailwind CSS and shadcn/ui for a consistent, reusable, and responsive UI design. It’s structured for scalability and production readiness with proper configuration and developer tooling.",
     tags: ["Next.js", "Prisma", "Tailwind", "PostgreSQL"],
     links: [{ href: "https://github.com/turbomerr/job-posting-website", label: "Code" }],
@@ -415,7 +403,7 @@ export default function Page() {
                       View Projects <ExternalLink className="ml-2 h-4 w-4" />
                     </Button>
                     <Button variant="outline" asChild>
-  <a href="/Omer-Gokbakar-CV.pdf" download>
+  <a href="/Omer_Gokbakar_Lebenslauf_Aktualisiert_v9.pdf" download>
     Download CV <Download className="ml-2 h-4 w-4" />
   </a>
 </Button>
