@@ -154,43 +154,110 @@ const socials = [
 const projects = [
   {
     title: "Admin Dashboard",
-    description: "The Admin Dashboard is a modern, responsive, and feature-rich web application designed for efficient management and visualization of data. Built with React, Tailwind CSS, and Recharts, this project provides a seamless user experience with an intuitive and sleek design.",
+    description:
+      "The Admin Dashboard is a modern, responsive, and feature-rich web application designed for efficient management and visualization of data. Built with React, Tailwind CSS, and Recharts, this project provides a seamless user experience with an intuitive and sleek design.",
     tags: ["React", "Recharts", "Tailwind"],
     links: [
-      { href: "https://github.com/turbomerr/admin-dashboard", label: "Code" },
+      {
+        href: "https://github.com/turbomerr/admin-dashboard",
+        label: "Code",
+      },
     ],
   },
   {
-  title: "Chat App Server",
-  description: "The Chat App Server is a Node.js and Express-based backend application that powers a real-time chat platform. It handles user authentication, message management, and database operations, ensuring fast and secure communication between users. Built with scalability and maintainability in mind, it serves as the foundation for a modern chat application.",
-  tags: ["Node.js", "Express", "MongoDB"],
-  links: [
-    { href: "https://github.com/turbomerr/chat-app-server", label: "Code" },
-  ],
-},
+    title: "Chat App Server",
+    description:
+      "The Chat App Server is a Node.js and Express-based backend application that powers a real-time chat platform. It handles user authentication, message management, and database operations, ensuring fast and secure communication between users. Built with scalability and maintainability in mind, it serves as the foundation for a modern chat application.",
+    tags: ["Node.js", "Express", "MongoDB"],
+    links: [
+      {
+        href: "https://github.com/turbomerr/chat-app-server",
+        label: "Code",
+      },
+    ],
+  },
   {
     title: "PostgreSQL Store",
     description:
       "A simple store app showcasing CRUD operations on PostgreSQL, built with Node.js/Express and Prisma, and deployed on Render. The goal is to practice relational schema design, migrations, and production deployment.",
-    tags: ["Node.js", "Express", "PostgreSQL", "NeonDB", "React", "Tailwind", "Vercel"],
+    tags: [
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "NeonDB",
+      "React",
+      "Tailwind",
+      "Vercel",
+    ],
     links: [
-      { href: "https://posgresql-store.onrender.com/", label: "Demo" },
-      { href: "https://github.com/turbomerr/pern-store", label: "Code" },
+      {
+        href: "https://posgresql-store.onrender.com/",
+        label: "Demo",
+      },
+      {
+        href: "https://github.com/turbomerr/pern-store",
+        label: "Code",
+      },
     ],
   },
   {
     title: "Product Store",
     description:
-      "MERN product management app with product CRUD. React + Chakra UI on the frontend, Node.js/Express API with MongoDB on the backend",
+      "MERN product management app with product CRUD. React + Chakra UI on the frontend, Node.js/Express API with MongoDB on the backend.",
     tags: ["React", "ChakraUI", "Node.js", "Express", "MongoDB"],
-    links: [{ href: "https://github.com/turbomerr/StoreProduct", label: "Code" }],
+    links: [
+      {
+        href: "https://github.com/turbomerr/StoreProduct",
+        label: "Code",
+      },
+    ],
   },
   {
     title: "Job Bew",
     description:
-      "Job Posting Website — A modern web application built with Next.js (TypeScript) for managing and displaying job listings. The project uses Prisma for database management, Tailwind CSS and shadcn/ui for a consistent, reusable, and responsive UI design. It’s structured for scalability and production readiness with proper configuration and developer tooling.",
+      "Job Posting Website — A modern web application built with Next.js and TypeScript for managing and displaying job listings. The project uses Prisma for database management, Tailwind CSS and shadcn/ui for a consistent, reusable, and responsive UI design.",
     tags: ["Next.js", "Prisma", "Tailwind", "PostgreSQL"],
-    links: [{ href: "https://github.com/turbomerr/job-posting-website", label: "Code" }],
+    links: [
+      {
+        href: "https://github.com/turbomerr/job-posting-website",
+        label: "Code",
+      },
+    ],
+  },
+  {
+    title: "Aircraft Sellsite",
+    description:
+      "An aircraft marketplace backend application built with TypeScript, Node.js and Express. It includes secure user authentication, MongoDB-based data management and Stripe payment integration for aircraft-related transactions.",
+    tags: [
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Stripe",
+    ],
+    links: [
+      {
+        href: "https://github.com/turbomerr/aircraft-sellsite",
+        label: "Code",
+      },
+    ],
+  },
+  {
+    title: "Versewalll",
+    description:
+      "A modern web platform that allows users to discover, create and share visually engaging verse-based content through a responsive and user-friendly interface.",
+    tags: ["TypeScript", "Web App", "Responsive Design"],
+    links: [
+      {
+        href: "https://versewalll.com/",
+        label: "Demo",
+      },
+      {
+        href: "https://github.com/turbomerr/versewalll",
+        label: "Code",
+      },
+    ],
   },
 ] as const;
 
