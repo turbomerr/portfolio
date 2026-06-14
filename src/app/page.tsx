@@ -403,7 +403,7 @@ export default function Page() {
                       View Projects <ExternalLink className="ml-2 h-4 w-4" />
                     </Button>
                     <Button variant="outline" asChild>
-                      <a href="/Omer_Gokbakar_v9.pdf" download>
+                      <a href="/Omer_Gokbakar_CV_English.pdf" download>
                         Download CV <Download className="ml-2 h-4 w-4" />
                       </a>
                     </Button>
