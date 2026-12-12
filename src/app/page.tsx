@@ -188,6 +188,32 @@ const projects = [
     ],
   },
   {
+    title: "Versewalll",
+    description:
+      "A full-stack web app that turns Quran verses into AI-generated phone wallpapers. Users pick any verse and Versewalll creates a unique wallpaper with BFL FLUX 2 Pro, drawing the Arabic verse and its translation on canvas; generation keeps running in the background while they browse. It is also a complete Quran reader: all 114 surahs and 30 juz with translations, recitation by 3 imams with a global audio player, verse search, bookmarks and 5 UI languages. Monetized with Stripe credit packages and monthly subscriptions.",
+    tags: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind",
+      "Express 5",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "FLUX 2 Pro",
+      "Stripe",
+    ],
+    links: [
+      {
+        href: "https://versewalll.com/",
+        label: "Demo",
+      },
+      {
+        href: "https://github.com/turbomerr/versewalll",
+        label: "Code",
+      },
+    ],
+  },
+  {
     title: "Aircraft Sellsite",
     description:
       "An aircraft marketplace backend application built with TypeScript, Node.js and Express. It includes secure user authentication, MongoDB-based data management and Stripe payment integration for aircraft-related transactions.",
@@ -202,22 +228,6 @@ const projects = [
     links: [
       {
         href: "https://github.com/turbomerr/aircraft-sellsite",
-        label: "Code",
-      },
-    ],
-  },
-  {
-    title: "Versewalll",
-    description:
-      "A modern web platform that allows users to discover, create and share visually engaging verse-based content through a responsive and user-friendly interface.",
-    tags: ["TypeScript", "Web App", "Responsive Design"],
-    links: [
-      {
-        href: "https://versewalll.com/",
-        label: "Demo",
-      },
-      {
-        href: "https://github.com/turbomerr/versewalll",
         label: "Code",
       },
     ],
