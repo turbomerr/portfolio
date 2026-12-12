@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Turbomerr.dev",
-  description: "Front to back, I turn real problems into fast, trustworthy web apps. I turn ideas into production-ready web products: clear UI, secure data, zero drama.",
+  description: "Omer Gokbakar – Computer Science student and developer building iOS apps (Yudum) and full-stack web products (Deutsch Wall). Clear UI, secure data, zero drama.",
 };
 
 export default function RootLayout({
