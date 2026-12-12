@@ -148,7 +148,7 @@ const nav = [
 
 const socials = [
   { href: "https://github.com/turbomerr", icon: Github, label: "GitHub" },
-  { href: "https://www.linkedin.com/in/%C3%B6mer-g%C3%B6kbakar-1043a7235/", icon: Linkedin, label: "LinkedIn" },
+  { href: "https://www.linkedin.com/in/omer-gokbakar/", icon: Linkedin, label: "LinkedIn" },
 ] as const;
 
 const projects = [
