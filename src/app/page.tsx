@@ -190,7 +190,7 @@ const projects = [
   {
     title: "Versewalll",
     description:
-      "A full-stack web app that turns Quran verses into AI-generated phone wallpapers. Users pick any verse and Versewalll creates a unique wallpaper with BFL FLUX 2 Pro, drawing the Arabic verse and its translation on canvas; generation keeps running in the background while they browse. It is also a complete Quran reader: all 114 surahs and 30 juz with translations, recitation by 3 imams with a global audio player, verse search, bookmarks and 5 UI languages. Monetized with Stripe credit packages and monthly subscriptions.",
+      "A full-stack web app that turns Quran verses into AI-generated phone wallpapers. Users pick a verse, choose a theme or write their own prompt, and Versewalll creates a unique wallpaper with BFL FLUX 2 Pro, drawing the Arabic verse and its translation on canvas; generation keeps running in the background while they browse. Includes a ready-made wallpaper store and is monetized with Stripe credit packages and monthly subscriptions.",
     tags: [
       "React",
       "TypeScript",
