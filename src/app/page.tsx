@@ -153,6 +153,67 @@ const socials = [
 
 const projects = [
   {
+    title: "Yudum: Water Tracker (iOS)",
+    description:
+      "A hydration tracker I designed, built and shipped solo to the App Store. Bali, a friendly whale, fills with the colour of every drink you log. One-tap logging from Home & Lock Screen widgets, the Dynamic Island, notifications, Control Center and Siri; 16 built-in drinks counted by their water content; smart reminders, streaks with unlockable costumes and bottles, Apple Health sync and 6 languages. Privacy by design: no account, no ads, no tracking.",
+    tags: ["Swift", "SwiftUI", "WidgetKit", "App Intents", "HealthKit", "iOS 17+"],
+    links: [
+      {
+        href: "https://apps.apple.com/app/id6839839110",
+        label: "App Store",
+      },
+    ],
+  },
+  {
+    title: "Deutsch Wall",
+    description:
+      "A German learning platform for Turkish speakers that I conceived, built and run on my own: \"One reel. One rule. One step forward.\" Includes a placement test, an A1–B2 grammar roadmap with interactive mini lessons, a reading library with vocabulary saving, listening and writing practice, and timed DSH mock exams with AI feedback (OpenAI) and German audio generated with ElevenLabs. Type-safe API contract with OpenAPI + Orval, Clerk authentication and a pnpm monorepo.",
+    tags: [
+      "React 19",
+      "TypeScript",
+      "Tailwind",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "OpenAPI",
+      "OpenAI",
+      "ElevenLabs",
+    ],
+    links: [
+      {
+        href: "https://deutschwall.com/",
+        label: "Live",
+      },
+    ],
+  },
+  {
+    title: "Versewalll",
+    description:
+      "A full-stack web app that turns Quran verses into AI-generated phone wallpapers. Users pick any verse and Versewalll creates a unique wallpaper with BFL FLUX 2 Pro, drawing the Arabic verse and its translation on canvas; generation keeps running in the background while they browse. It is also a complete Quran reader: all 114 surahs and 30 juz with translations, recitation by 3 imams with a global audio player, verse search, bookmarks and 5 UI languages. Monetized with Stripe credit packages and monthly subscriptions.",
+    tags: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind",
+      "Express 5",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "FLUX 2 Pro",
+      "Stripe",
+    ],
+    links: [
+      {
+        href: "https://versewalll.com/",
+        label: "Demo",
+      },
+      {
+        href: "https://github.com/turbomerr/versewalll",
+        label: "Code",
+      },
+    ],
+  },
+  {
     title: "Aircraft Sellsite",
     description:
       "An aircraft marketplace backend application built with TypeScript, Node.js and Express. It includes secure user authentication, MongoDB-based data management and Stripe payment integration for aircraft-related transactions.",
@@ -167,22 +228,6 @@ const projects = [
     links: [
       {
         href: "https://github.com/turbomerr/aircraft-sellsite",
-        label: "Code",
-      },
-    ],
-  },
-  {
-    title: "Versewalll",
-    description:
-      "A modern web platform that allows users to discover, create and share visually engaging verse-based content through a responsive and user-friendly interface.",
-    tags: ["TypeScript", "Web App", "Responsive Design"],
-    links: [
-      {
-        href: "https://versewalll.com/",
-        label: "Demo",
-      },
-      {
-        href: "https://github.com/turbomerr/versewalll",
         label: "Code",
       },
     ],
@@ -257,6 +302,8 @@ const projects = [
 ] as const;
 
 const skills = [
+  { name: "Swift / SwiftUI", icon: "simple-icons:swift" },
+  { name: "Xcode", icon: "simple-icons:xcode" },
   { name: "TypeScript", icon: "simple-icons:typescript" },
   { name: "JavaScript", icon: "simple-icons:javascript" },
   { name: "Tailwind", icon: "simple-icons:tailwindcss" },
@@ -269,6 +316,8 @@ const skills = [
   { name: "Prisma", icon: "simple-icons:prisma" },
   { name: "Docker", icon: "simple-icons:docker" },
   { name: "Git", icon: "simple-icons:git" },
+  { name: "OpenAI API", icon: "simple-icons:openai" },
+  { name: "Figma", icon: "simple-icons:figma" },
 ] as const;
 
 function DevChecks() {
@@ -393,10 +442,10 @@ export default function Page() {
                 <motion.div className="md:col-span-3" variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: false, amount: 0.3 }}>
                   <motion.h1 className="text-3xl font-bold leading-tight sm:text-4xl md:text-5xl" variants={fadeInUp}>
                     Hey, I’m <span className="text-primary">Omer Gokbakar</span> —
-                    <br className="hidden md:block" /> building modern web experiences
+                    <br className="hidden md:block" /> building iOS apps and modern web experiences
                   </motion.h1>
                   <motion.p className="mt-4 max-w-prose text-muted-foreground" variants={fadeInUp}>
-                    Front to back, I turn real problems into fast, trustworthy web apps. I turn ideas into production-ready web products: clear UI, secure data, zero drama.
+                    Computer Science student in Germany who ships real products: Yudum, my SwiftUI water tracker on the App Store, and Deutsch Wall, a full-stack German learning platform. Clear UI, secure data, zero drama.
                   </motion.p>
                   <motion.div className="mt-6 flex flex-wrap items-center gap-3" variants={fadeInUp}>
                     <Button onClick={() => scrollTo("projects")}>
@@ -443,10 +492,13 @@ export default function Page() {
                 </motion.div>
                 <motion.div className="md:col-span-2 max-w-prose leading-relaxed space-y-4 text-muted-foreground" variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: false, amount: 0.3 }}>
                   <motion.p variants={fadeInUp}>
-                    From interface to database, I build the whole path—usable UIs, secure endpoints, and truthful data—optimized for clarity, performance, and long-term maintainability.
+                    I’m Omer, a Computer Science (B.Sc.) student at the University of Wuppertal. I’ve been living in Germany for four years, and I like building products that people actually use — from the first sketch to the release.
                   </motion.p>
                   <motion.p variants={fadeInUp}>
-                    I’m an enthusiastic full-stack developer with 2+ years of hands-on experience crafting high-performance websites that deliver exceptional speed and user experiences.
+                    On iOS, I built and shipped Yudum, a SwiftUI water tracker with widgets, Dynamic Island, Siri and Apple Health integration. On the web, I built Deutsch Wall, a German learning platform with React, Node.js, PostgreSQL and AI-powered feedback.
+                  </motion.p>
+                  <motion.p variants={fadeInUp}>
+                    From interface to database, I build the whole path—usable UIs, secure endpoints, and truthful data—optimized for clarity, performance, and long-term maintainability. I speak Turkish, German and English, and I’m open to working student positions and internships in software and app development.
                   </motion.p>
                 </motion.div>
               </div>
