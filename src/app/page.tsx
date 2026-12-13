@@ -188,6 +188,18 @@ const projects = [
     ],
   },
   {
+    title: "Classic Cuts – Client Website (Freelance)",
+    description:
+      "Website for a hair salon in Wuppertal, built for a paying client: designed, developed and launched end to end, and maintained on an ongoing basis. One-page German site with services and price list, salon presentation, photo gallery, Google reviews, Instagram, map and directions, and phone booking. I set up the domain, hosting and SEO – the site ranks #1 on Google for the salon's name.",
+    tags: ["HTML", "CSS", "JavaScript", "SEO", "Freelance"],
+    links: [
+      {
+        href: "https://classic-cuts.eu",
+        label: "Live",
+      },
+    ],
+  },
+  {
     title: "Versewalll",
     description:
       "A full-stack web app that turns Quran verses into AI-generated phone wallpapers. Users pick a verse, choose a theme or write their own prompt, and Versewalll creates a unique wallpaper with BFL FLUX 2 Pro, drawing the Arabic verse and its translation on canvas; generation keeps running in the background while they browse. Includes a ready-made wallpaper store and is monetized with Stripe credit packages and monthly subscriptions.",
