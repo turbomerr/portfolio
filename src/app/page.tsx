@@ -197,6 +197,10 @@ const projects = [
         href: "https://classic-cuts.eu",
         label: "Live",
       },
+      {
+        href: "https://github.com/turbomerr/classic-cuts",
+        label: "Code",
+      },
     ],
   },
   {
