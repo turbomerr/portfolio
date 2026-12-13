@@ -190,7 +190,7 @@ const projects = [
   {
     title: "Classic Cuts – Client Website (Freelance)",
     description:
-      "Website for a hair salon in Wuppertal, built for a paying client: designed, developed and launched end to end, and maintained on an ongoing basis. One-page German site with services and price list, salon presentation, photo gallery, Google reviews, Instagram, map and directions, and phone booking. I set up the domain, hosting and SEO – the site ranks #1 on Google for the salon's name.",
+      "Website for a hair salon in Wuppertal, built for a paying client: designed, developed, launched end to end and handed over to the client. One-page German site with services and price list, salon presentation, photo gallery, Google reviews, Instagram, map and directions, and phone booking. I set up the domain, hosting and SEO – the site ranks #1 on Google for the salon's name.",
     tags: ["HTML", "CSS", "JavaScript", "SEO", "Freelance"],
     links: [
       {
